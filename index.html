@@ -1,50 +1,38 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hamidu Modibbo</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dynamic Restaurant Menu</title>
 
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<!-- Custom CSS -->
+<link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <header>
-        <h1>Hamid Adamu</h1>
-        <p>Aspiring Full stack developer | Web Design and Cyber Security Expert</p>
-    </header>
 
-    <nav>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#contact">Contact</a>
-    </nav>
+<div class="container">
 
-    <section id="about">
-        <h2>About Me</h2>
-        <p>My name is Hamidu Modibbo. I am passionate about Web design, development and cyber security.
-            I aim to become a skilled fullstack developer and work with leading compamies world wide then build my startup
-        </p>
-    </section>
+<h1>Restaurant Menu</h1>
 
-    <section id="services">
-        <h2>What I do</h2>
-        <ul>
-            <li>Web design</li>
-            <li>Web development</li>
-            <li>Backend Development(...In progress)</li>
-            <li>Bug bounty hacking</li>
-        </ul>
-    </section>
+<!-- Category Buttons -->
+<div class="btn-container" id="buttons"></div>
 
-    <section id="contact">
-        <h2>Contact</h2>
-        <p>email: hameedkomsiri6656@gmail.com</p>
-        <p>Phone: +2349060734245</p>
+<!-- Menu Items -->
+<div class="menu-grid" id="menu-grid"></div>
 
-    </section>
+<!-- Menu Insights -->
+<div class="insights">
+<h3>Menu Insights</h3>
+<p id="total-items"></p>
+<p id="avg-price"></p>
+</div>
 
-    <footer>
-        <p>&copy; 2025 Hamidu modibbo. All rights reserved.</p>
-    </footer>
+</div>
 
+
+<script src="script.js"></script>
 </body>
 </html>
